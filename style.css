@@ -1,0 +1,80 @@
+/* style.css */
+
+/* 게임 전체 컨테이너 중앙 정렬 */
+.game-container {
+  width: 80%;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* 상태 패널 스타일 */
+#status-panel {
+  background-color: #f0f0f0;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+/* 기본 버튼 스타일 */
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* 버튼 호버 효과 */
+button:hover {
+  background-color: #45a049;
+}
+
+/* 상점 영역 스타일 */
+#shop {
+  background-color: #fff;
+  border: 2px solid #ddd;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+/* 상점 아이템 스타일 */
+.shop-item {
+  border-bottom: 1px solid #ccc;
+  padding: 10px 0;
+}
+
+.shop-item:last-child {
+  border-bottom: none;
+}
+
+/* 결과 팝업 스타일 */
+#result-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+/* 팝업 내용 상자 스타일 */
+.popup-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* 팝업 숨김 클래스 */
+.hidden {
+  display: none !important;
+}

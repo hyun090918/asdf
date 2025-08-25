@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>대통령 키우기</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <!-- 상태 패널: 현재 돈과 초당 수입을 표시 -->
+    <section id="status-panel">
+      <p>현재 돈: <span id="current-money">0</span> 원</p>
+      <p>초당 수입: <span id="income-per-second">0</span> 원</p>
+    </section>
+    
+    <!-- 돈 벌기: 터치하여 돈을 벌 수 있는 버튼 -->
+    <button id="click-button">터치하여 돈 벌기</button>
+    
+    <!-- 상점: 부동산 목록과 각 부동산의 정보 및 구매 버튼 -->
+    <section id="shop">
+      <h2>부동산 상점</h2>
+      <div class="shop-item" data-index="0">
+        <p>원룸</p>
+        <p>가격: <span class="item-price">10000</span> 원</p>
+        <p>초당 수입 증가: <span class="item-income">100</span> 원</p>
+        <button class="buy-button">구매</button>
+      </div>
+      <div class="shop-item" data-index="1">
+        <p>아파트</p>
+        <p>가격: <span class="item-price">50000</span> 원</p>
+        <p>초당 수입 증가: <span class="item-income">500</span> 원</p>
+        <button class="buy-button">구매</button>
+      </div>
+      <div class="shop-item" data-index="2">
+        <p>상가 건물</p>
+        <p>가격: <span class="item-price">200000</span> 원</p>
+        <p>초당 수입 증가: <span class="item-income">2000</span> 원</p>
+        <button class="buy-button">구매</button>
+      </div>
+      <div class="shop-item" data-index="3">
+        <p>고층 빌딩</p>
+        <p>가격: <span class="item-price">1000000</span> 원</p>
+        <p>초당 수입 증가: <span class="item-income">10000</span> 원</p>
+        <button class="buy-button">구매</button>
+      </div>
+    </section>
+    
+    <!-- 대선 출마 버튼: 현재 돈이 충분할 때 활성화 -->
+    <button id="election-button" disabled>대선 출마: <span id="election-cost">500,000</span> 원</button>
+    
+    <!-- 결과 팝업: 당선/낙선 결과를 표시 (초기에는 숨김 처리) -->
+    <div id="result-popup" class="hidden">
+      <div class="popup-content">
+        <p id="result-message"></p>
+        <button id="close-popup">닫기</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
